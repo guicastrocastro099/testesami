@@ -1,0 +1,10 @@
+﻿{
+  "name": "dmhealth-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "~/.bun/bin/bun server.js",
+    "dev": "~/.bun/bin/bun --watch server.js"
+  }
+}

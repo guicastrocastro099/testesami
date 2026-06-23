@@ -1,0 +1,364 @@
+Arquitetura de Domínios, Rotas e Estratégia de Landing Pages — DM Health
+A estrutura digital da DM Health foi desenhada para suportar simultaneamente três objetivos críticos:
+•	clareza comercial 
+•	profundidade técnica 
+•	escala de aquisição (SEO e conversão) 
+Essa arquitetura não se baseia em múltiplos sites independentes, mas em um sistema integrado de domínios e rotas que refletem a própria estrutura da empresa:
+uma plataforma única com diferentes pontos de entrada e níveis de profundidade conforme o estágio da decisão do usuário
+
+Princípio central
+A organização dos domínios segue uma lógica simples e estratégica:
+cada domínio responde a uma pergunta diferente do usuário
+Pergunta	Domínio
+Isso resolve meu problema?	ecomind.health
+Posso confiar nisso?	dmhealth.com.br
+Isso funciona na prática?	midly.app
+
+1. ecomind.health — Entrada comercial
+Função
+O domínio ecomind.health é a principal porta de entrada para o mercado corporativo.
+Seu objetivo é:
+•	capturar demanda 
+•	comunicar o problema 
+•	apresentar a solução 
+•	gerar conversão (pilotos, reuniões, leads) 
+
+Estrutura de landing
+A landing principal deve ser direta e orientada à decisão:
+•	problema: carga cognitiva e exposição contínua 
+•	mudança: novo modelo de risco ocupacional 
+•	solução: EcoMind 
+•	entrega: plano de ação estruturado 
+•	conexão: NR-1 e NR-17 
+
+Rotas internas (SEO e profundidade)
+Para ampliar relevância e ranqueamento, o domínio se expande em rotas específicas:
+
+ecomind.health/tecnoestresse
+Foco:
+•	carga cognitiva 
+•	sobrecarga informacional 
+•	trabalho digital 
+Função:
+•	capturar buscas relacionadas a estresse digital 
+•	educar o mercado 
+•	posicionar a DM Health como referência 
+SEO:
+•	tecnoestresse no trabalho 
+•	carga cognitiva no trabalho 
+•	saúde mental digital corporativa 
+
+ecomind.health/clima
+Foco:
+•	ambiente físico 
+•	qualidade do ar 
+•	percepção ambiental 
+Função:
+•	ampliar a leitura de risco além do digital 
+•	capturar buscas relacionadas ao ambiente de trabalho 
+SEO:
+•	qualidade do ar no trabalho 
+•	ambiente de trabalho e saúde 
+•	clima organizacional e ambiente físico 
+
+Estratégia
+As rotas não são produtos separados. Elas funcionam como páginas de aprofundamento que aumentam SEO e reforçam autoridade dentro da mesma solução.
+
+2. dmhealth.com.br — Estrutura institucional
+Função
+O domínio dmhealth.com.br atua como base institucional da empresa.
+Sua função é:
+•	apresentar a DM Health 
+•	consolidar credibilidade 
+•	evidenciar capacidade técnica 
+•	mostrar base científica e tecnológica 
+
+Estrutura da landing
+A página não deve vender diretamente. Ela deve:
+•	apresentar a empresa 
+•	mostrar a arquitetura 
+•	direcionar para EcoMind e Midly 
+
+Rotas internas (profundidade técnica)
+
+dmhealth.com.br/dynamic
+Foco:
+•	monitoramento remoto 
+•	coleta contínua de dados 
+•	infraestrutura 
+Função:
+•	explicar como a plataforma funciona 
+•	reforçar capacidade técnica 
+SEO:
+•	monitoramento remoto em saúde 
+•	remote patient monitoring 
+
+dmhealth.com.br/governance (ou /pacef)
+Foco:
+•	governança de IA 
+•	validação 
+•	rastreabilidade 
+Função:
+•	diferenciar a DM Health tecnicamente 
+•	atrair parceiros e investidores 
+SEO:
+•	governança de IA em saúde 
+•	AI governance healthcare 
+
+Estratégia
+Essas rotas não são pontos de entrada comercial. Elas funcionam como páginas de suporte para decisões mais avançadas.
+
+3. midly.app — Aplicação e prova
+Função
+O domínio midly.app demonstra a aplicação prática da infraestrutura da DM Health.
+Ele responde à pergunta:
+isso funciona na prática?
+
+Estrutura da landing
+A página principal apresenta:
+•	conceito de monitoramento contínuo 
+•	foco em saúde da mulher 
+•	visão longitudinal 
+
+Rotas clínicas (estrutura modular)
+
+midly.app/ciclo
+Foco:
+•	ciclo menstrual 
+•	variações hormonais 
+•	sintomas funcionais 
+SEO:
+•	monitoramento do ciclo menstrual 
+•	acompanhamento hormonal digital 
+
+midly.app/perinatal
+Foco:
+•	gestação 
+•	pós-parto 
+•	acompanhamento contínuo 
+SEO:
+•	monitoramento gestacional remoto 
+•	saúde materna digital 
+
+midly.app/climaterio
+Foco:
+•	transição hormonal 
+•	sintomas 
+•	qualidade de vida 
+SEO:
+•	acompanhamento do climatério 
+•	menopausa e tecnologia em saúde 
+
+Estratégia
+Essas rotas representam contextos clínicos distintos dentro de uma mesma lógica de monitoramento contínuo.
+
+Decisão crítica: rotas versus subdomínios
+A DM Health opta por utilizar rotas em vez de subdomínios.
+Motivos:
+•	concentração de autoridade de domínio 
+•	melhor desempenho em SEO 
+•	simplificação de gestão 
+•	reforço da percepção de produto único 
+
+Integração entre SEO e conversão
+A arquitetura permite três etapas:
+1.	Aquisição
+O usuário entra por páginas específicas, como /tecnoestresse, /clima, /ciclo ou /perinatal 
+2.	Consolidação
+O usuário entende a solução geral (EcoMind ou Midly) 
+3.	Conversão
+O usuário agenda reunião ou piloto 
+
+Síntese estratégica
+A estrutura digital da DM Health não é apenas uma organização de páginas.
+Ela representa uma estratégia integrada de aquisição, educação e conversão baseada na arquitetura do produto.
+
+Função de cada camada
+Camada	Papel
+EcoMind	captura e converte
+DM Health	sustenta e valida
+Midly	prova e demonstra
+Rotas	escalam SEO e aprofundamento
+
+Conclusão
+Essa arquitetura permite que a DM Health:
+•	capture demanda em múltiplos pontos 
+•	mantenha narrativa coerente 
+•	evite fragmentação de marca 
+•	escale SEO sem perder clareza 
+•	transforme complexidade em decisão 
+
+Complemento Estratégico — Execução de Landing Pages, UX e SEO
+A arquitetura de domínios e rotas da DM Health estabelece uma base sólida de posicionamento e aquisição. No entanto, seu valor real emerge na forma como essa estrutura é traduzida em landing pages funcionais, interconectadas e orientadas à decisão.
+Este complemento define como essa arquitetura se materializa em:
+•	experiência do usuário 
+•	estrutura de páginas 
+•	estratégia de SEO 
+•	fluxo de conversão 
+
+1. Sistema de Landing Pages (não páginas isoladas)
+A DM Health não opera com uma única landing page centralizada, mas com um sistema distribuído de landing pages, onde cada página desempenha um papel específico no funil.
+Essa abordagem permite:
+•	maior precisão na comunicação 
+•	melhor performance em SEO 
+•	redução de ruído cognitivo 
+•	aumento da taxa de conversão 
+O modelo adotado é:
+múltiplas páginas com funções distintas, conectadas por uma narrativa única
+
+Tipos de landing pages
+A estrutura se organiza em quatro tipos principais:
+1. Landing de Conversão (EcoMind)
+Responsável por transformar interesse em ação.
+2. Landings de Aquisição (SEO)
+Responsáveis por capturar tráfego orgânico qualificado.
+3. Landing Institucional (DM Health)
+Responsável por validar credibilidade e estrutura.
+4. Landings de Prova (Midly)
+Responsáveis por demonstrar aplicação real.
+
+2. Estrutura de UX das páginas
+Cada tipo de página segue uma lógica de construção específica, baseada no nível de maturidade do usuário.
+
+EcoMind — UX de decisão
+A landing principal deve ser construída para leitura rápida e ação direta.
+Estrutura recomendada:
+1.	Problema claro e imediato 
+2.	Reinterpretação do problema (nova lógica de risco) 
+3.	Apresentação da solução 
+4.	Explicação simplificada de funcionamento 
+5.	Conexão regulatória (NR-1 e NR-17) 
+6.	Entrega objetiva (plano de ação) 
+7.	Chamada para ação 
+O objetivo não é explicar tudo, mas permitir que o usuário diga:
+isso resolve um problema real que eu tenho
+
+Landings SEO — UX de aprofundamento
+As páginas de tecnoestresse e clima devem ser construídas como conteúdos de entrada.
+Estrutura recomendada:
+1.	Definição do problema específico 
+2.	Explicação contextual 
+3.	Impacto no trabalho e na organização 
+4.	Ampliação do entendimento 
+5.	Transição para solução (EcoMind) 
+O objetivo é:
+•	educar 
+•	gerar autoridade 
+•	redirecionar 
+
+DM Health — UX de confiança
+A landing institucional deve evitar complexidade excessiva.
+Estrutura recomendada:
+1.	Posicionamento claro da empresa 
+2.	Separação de caminhos (empresas vs saúde) 
+3.	Apresentação da infraestrutura 
+4.	Diferenciais estruturais 
+5.	Redirecionamento para produtos 
+O objetivo é responder:
+essa empresa tem base real para sustentar o que propõe?
+
+Midly — UX de validação
+A landing do Midly deve mostrar aplicação concreta.
+Estrutura recomendada:
+1.	Problema clínico (cuidado pontual) 
+2.	Proposta de continuidade 
+3.	Funcionamento simplificado 
+4.	Organização por fases (ciclo, perinatal, climatério) 
+5.	Conexão com a infraestrutura DM 
+O objetivo é responder:
+isso já está sendo aplicado de forma prática?
+
+3. Estratégia de SEO integrada
+A arquitetura proposta permite construir um modelo de SEO baseado em clusters.
+
+Cluster EcoMind (corporativo)
+Páginas:
+•	ecomind.health 
+•	/tecnoestresse 
+•	/clima 
+Estratégia:
+•	capturar termos relacionados a trabalho e risco 
+•	posicionar EcoMind como solução 
+•	consolidar autoridade temática 
+
+Cluster Midly (saúde)
+Páginas:
+•	/ciclo 
+•	/perinatal 
+•	/climaterio 
+Estratégia:
+•	capturar buscas específicas por fase da vida 
+•	gerar identificação direta 
+•	ampliar alcance orgânico 
+
+Cluster institucional
+Páginas:
+•	DM Health 
+•	/dynamic 
+•	/governance 
+Estratégia:
+•	captar buscas institucionais e técnicas 
+•	reforçar posicionamento em IA e saúde 
+•	apoiar decisões mais avançadas 
+
+4. Lógica de navegação e interconexão
+O valor da arquitetura depende da conexão entre as páginas.
+
+Fluxo esperado
+Entrada:
+usuário chega por busca ou indicação
+Exploração:
+consome conteúdo específico (SEO)
+Consolidação:
+acessa EcoMind
+Validação:
+acessa DM Health
+Confirmação:
+acessa Midly
+Ação:
+retorna para EcoMind e converte
+
+Diretriz crítica
+As páginas devem sempre conter:
+•	links contextuais 
+•	chamadas de continuidade 
+•	caminhos claros de navegação 
+
+5. Diretrizes de design e leitura
+Para garantir performance, as páginas devem seguir princípios consistentes:
+•	textos curtos e diretos 
+•	uso de blocos visuais (cards, listas, fluxos) 
+•	destaque de frases-chave 
+•	espaçamento adequado 
+•	hierarquia visual clara 
+Evitar:
+•	textos longos e densos 
+•	linguagem excessivamente técnica 
+•	excesso de explicação 
+
+6. Conversão como resultado da estrutura
+A conversão não ocorre apenas na landing principal.
+Ela é resultado da soma de:
+•	clareza na entrada 
+•	profundidade no conteúdo 
+•	confiança institucional 
+•	prova de aplicação 
+Essa arquitetura permite que diferentes perfis de usuário encontrem o nível de informação necessário para avançar.
+
+Síntese do complemento
+A arquitetura definida no documento original ganha escala e efetividade quando traduzida em um sistema de landing pages com funções claras.
+Essa abordagem transforma:
+•	domínios → em portas de entrada 
+•	rotas → em profundidade estratégica 
+•	páginas → em etapas de decisão 
+
+Conclusão complementar
+A combinação entre arquitetura de domínios, landing pages estruturadas e SEO orientado permite que a DM Health opere não apenas como uma presença digital, mas como um sistema ativo de aquisição e conversão.
+Essa estrutura possibilita:
+•	entrada por múltiplos pontos 
+•	construção progressiva de entendimento 
+•	redução de fricção na decisão 
+•	aumento da taxa de conversão 
+E, principalmente:
+transforma uma proposta complexa em uma jornada simples, navegável e orientada à ação.
+
